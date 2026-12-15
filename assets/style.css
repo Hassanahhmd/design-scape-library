@@ -91,7 +91,7 @@ html[lang="ar"] .hero h1{font-size:clamp(1.95rem,4vw,3rem)}
 .hero-meta{display:flex; flex-wrap:wrap; gap:8px; margin-top:26px}
 .chip{border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:11.5px; color:var(--muted); background:rgba(255,255,255,.35)}
 .hero-art{position:relative; margin:0}
-.hero-art img{border-radius:20px; border:1px solid var(--line); box-shadow:0 24px 50px -34px rgba(43,49,34,.55)}
+.hero-art img{aspect-ratio:920/520; object-fit:cover; border-radius:20px; border:1px solid var(--line); box-shadow:0 24px 50px -34px rgba(43,49,34,.55)}
 .art-cap{position:absolute; inset-block-end:14px; inset-inline-start:14px;
   background:rgba(252,248,239,.93); border:1px solid var(--line); border-radius:999px;
   padding:7px 13px; font-family:'Plex Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--olive-2)}
@@ -239,7 +239,7 @@ footer{background:var(--olive-2); color:rgba(246,238,223,.72); padding:44px 0 34
 /* ---------- proof / strengths ---------- */
 .proof{display:grid; grid-template-columns:1fr 1fr; gap:24px}
 .proof-card{background:var(--paper); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column}
-.proof-card img{width:100%; height:auto; border-bottom:1px solid var(--line)}
+.proof-card img{width:100%; height:auto; aspect-ratio:1100/825; object-fit:cover; border-bottom:1px solid var(--line)}
 .proof-body{padding:22px 24px 24px}
 .proof-card h3{font-size:17px; color:var(--olive-2)}
 .proof-card p{margin-top:9px; font-size:14.5px; color:#4f5040}
@@ -313,3 +313,4 @@ html[lang="ar"] .plan-alt{font-size:10.5px; letter-spacing:0}
   border:1px solid var(--line-soft); background:rgba(255,255,255,.5); border-radius:12px; padding:10px 16px}
 .egypt-line{margin:16px 0 0; font-size:13px; line-height:1.7; color:var(--muted); text-align:center; max-width:760px; margin-inline:auto}
 .egypt-line a{color:var(--olive-2); border-bottom:1px solid var(--line)}
+
