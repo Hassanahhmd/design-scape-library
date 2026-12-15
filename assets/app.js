@@ -67,9 +67,9 @@
       var ar = document.querySelector('[data-alt="' + term + '-ar"]');
       if (ar) ar.textContent = '\u2248 ' + num(egp) + ' \u062c\u0646\u064a\u0647 \u0645\u0635\u0631\u064a \u00b7 \u2248 ' + num(sarOf(egp)) + ' \u0631\u064a\u0627\u0644 \u0633\u0639\u0648\u062f\u064a';
       var re = document.querySelector('[data-ren="' + term + '-en"]');
-      if (re) re.textContent = 'Renewal: ' + money(rnd(egp * RENEW / 100)) + ' a year (' + RENEW + '% of the plan price).';
+      if (re) re.textContent = 'Renewal: ' + money(rnd(egp * RENEW / 100)) + ' a year.';
       var ra = document.querySelector('[data-ren="' + term + '-ar"]');
-      if (ra) ra.textContent = '\u0627\u0644\u062a\u062c\u062f\u064a\u062f: ' + money(rnd(egp * RENEW / 100)) + ' \u0641\u064a \u0627\u0644\u0633\u0646\u0629 (' + RENEW + '\u066a \u0645\u0646 \u0633\u0639\u0631 \u0627\u0644\u0628\u0627\u0642\u0629).';
+      if (ra) ra.textContent = '\u0627\u0644\u062a\u062c\u062f\u064a\u062f: ' + money(rnd(egp * RENEW / 100)) + ' \u0641\u064a \u0627\u0644\u0633\u0646\u0629.';
     }
     put('year', y);
     put('life', l);
