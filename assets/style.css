@@ -98,7 +98,7 @@ html[lang="ar"] .hero h1{font-size:clamp(1.95rem,4vw,3rem)}
 
 /* ---------- stats ---------- */
 .stats{background:var(--beige-2); border-block:1px solid var(--line)}
-.stats-grid{display:grid; grid-template-columns:repeat(5,1fr)}
+.stats-grid{display:grid; grid-template-columns:repeat(3,1fr)}
 .stat{padding:24px 20px; border-inline-start:1px solid var(--line)}
 .stat:first-child{border-inline-start:0; padding-inline-start:0}
 .stat b{display:block; font-family:'Almarai'; font-weight:800; font-size:30px; line-height:1; color:var(--olive-2)}
@@ -212,6 +212,7 @@ footer{background:var(--olive-2); color:rgba(246,238,223,.72); padding:44px 0 34
 @media (max-width:720px){
   .nav{display:none}
   .stats-grid{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){grid-column:1/-1}
   .stat{border-inline-start:0; border-top:1px solid var(--line); padding-inline-start:0}
   .stat:nth-child(1),.stat:nth-child(2){border-top:0}
   .get-grid,.features,.gal{grid-template-columns:1fr}
