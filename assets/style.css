@@ -315,3 +315,5 @@ html[lang="ar"] .plan-alt{font-size:10.5px; letter-spacing:0}
 .egypt-line{margin:16px 0 0; font-size:13px; line-height:1.7; color:var(--muted); text-align:center; max-width:760px; margin-inline:auto}
 .egypt-line a{color:var(--olive-2); border-bottom:1px solid var(--line)}
 
+
+.films{display:grid;grid-template-columns:1fr 1fr;gap:24px}.films figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}.films video{display:block;width:100%;aspect-ratio:16/9;background:#1d1d17;object-fit:cover}.films figcaption{padding:12px 16px;font-size:12.5px;color:var(--muted)}.trial-cta{display:flex;flex-wrap:wrap;gap:10px}@media (max-width:720px){.films{grid-template-columns:1fr}}
