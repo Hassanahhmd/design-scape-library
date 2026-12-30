@@ -77,7 +77,7 @@
 
   /* ---------- Licence plans & currency converter ---------- */
   var RATE = 55, MARKUP = 15, SARU = 3.75, RENEW = 40;
-  var C_BASE = 4800, C_PER = 1200, L_BASE = 7200, L_PER = 1700, D_MIN = 4, D_MAX = 50;
+  var C_BASE = 3100, C_PER = 600, L_BASE = 7200, L_PER = 1700, D_MIN = 4, D_MAX = 50;
   var dev = D_MIN;
 
   function rnd(x) { return Math.floor(x + 0.5); }
