@@ -519,14 +519,14 @@
 
     var PAIRS = [
       {
-        before: 'img/proof-kitchen.jpg',
-        after: 'img/sketchup-unit.jpg',
+        before: 'img/proof-kitchen.webp',
+        after: 'img/sketchup-unit.webp',
         bEn: 'Inside SketchUp Viewport', bAr: 'جوه شاشة سكتش أب',
         aEn: 'Rendered in 3ds Max', aAr: 'الرندر النهائي في 3ds Max'
       },
       {
-        before: 'img/max-tall.jpg',
-        after: 'img/max-open.jpg',
+        before: 'img/max-tall.webp',
+        after: 'img/max-open.webp',
         bEn: 'Doors & Drawers Closed', bAr: 'الضلف والأدراج مقفولة',
         aEn: 'Open Doors & Hinges Check', aAr: 'الضلف والأرفف مفتوحة من الداخل'
       }
