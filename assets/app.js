@@ -1,24 +1,12 @@
-/* Design Scape Library — Customer Experience, Motion & Paddle-Ready Checkout Controller */
+/* Design Scape Library — Customer Experience & Motion Controller */
 (function () {
   var STORE = 'dsl-lang';
   var root = document.documentElement;
   var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Paddle-ready checkout configuration ----------
-     Tomorrow when Paddle approves: switch mode to 'paddle', set clientToken & priceIds! */
-  var DSL_CHECKOUT = {
-    mode: 'whatsapp', // 'whatsapp' | 'paddle'
-    clientToken: '',
-    priceIds: {
-      '1-year': '', '1-life': '',
-      '2-year': '', '2-life': '',
-      '3-year': '', '3-life': ''
-    }
-  };
-
   /* ---------- Smart bilingual detection ----------
      Opens in Arabic for Arabic browsers & MENA timezones (even on English Windows),
-     and in English for international visitors / Paddle review bots unless overridden. */
+     and in English for international visitors unless overridden. */
   function detect() {
     var m = /[?&]lang=(ar|en)/.exec(location.search);
     if (m) return m[1];
@@ -917,20 +905,6 @@
       }
     }, { passive: true });
     onScroll();
-
-    /* Paddle hook placeholder for tomorrow's switch */
-    if (DSL_CHECKOUT.mode === 'paddle' && window.Paddle) {
-      var planBtns = document.querySelectorAll('[data-plan-id]');
-      for (var p = 0; p < planBtns.length; p++) {
-        planBtns[p].addEventListener('click', function (e) {
-          var pid = DSL_CHECKOUT.priceIds[this.getAttribute('data-plan-id')];
-          if (pid && window.Paddle && window.Paddle.Checkout) {
-            e.preventDefault();
-            window.Paddle.Checkout.open({ items: [{ priceId: pid, quantity: 1 }] });
-          }
-        });
-      }
-    }
   }
 
   document.addEventListener('DOMContentLoaded', function () {
